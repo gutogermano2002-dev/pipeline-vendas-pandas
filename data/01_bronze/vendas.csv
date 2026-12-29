@@ -1,0 +1,13 @@
+idVenda;data;produto;quantidade;valorUnitario;cliente
+101;2026-12-01;Teclado Mecânico;1;250.00;Ana Silva
+102;2026-12-01;Mouse Gamer;2;120.50;Carlos Eduardo
+103;2026-12-02;Monitor 24";1;899.90;
+104;2026-12-02;Cabo HDMI;3;35.00;Mariana Costa
+102;2026-12-01;Mouse Gamer;2;120.50;Carlos Eduardo
+105;2026-12-03;Headset USB;;180.00;João Pedro
+106;2026-12-04;Webcam HD;1;210.00;Fernanda Lima
+107;2026-12-04;Mousepad XL;4;45.00;Lucas Oliveira
+104;2026-12-02;Cabo HDMI;3;35.00;Mariana Costa
+108;2026-12-05;Suporte para Notebook;2;75.00;
+109;2026-12-06;SSD 512GB;1;310.00;Rafael Souza
+110;2026-12-06;Memória RAM 16GB;2;240.00;Beatriz Alves
